@@ -1,0 +1,13 @@
+<div class="card">
+    <ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between" *ngFor="let post of postArr;">
+            <strong>
+                {{post.title}}
+            </strong>
+            <div>
+                <button class="btn btn-sm btn-primary">Edit</button>
+                <button class="btn btn-sm btn-danger ml-2" (click)="onPostRemove(post.id)">Remove</button>
+            </div>
+        </li>
+    </ul>
+</div>
