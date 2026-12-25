@@ -3,6 +3,7 @@ import { MatDialog, MatDialogConfig } from '@angular/material/dialog';
 import { Itodo } from 'src/app/shared/models/todo';
 import { TodoService } from 'src/app/shared/service/todo.service';
 import { GetConfirmComponent } from '../../../get-confirm/get-confirm.component';
+import { ShowMessageService } from 'src/app/shared/service/show-message.service';
 
 @Component({
   selector: 'app-todo-list',
@@ -12,7 +13,7 @@ import { GetConfirmComponent } from '../../../get-confirm/get-confirm.component'
 export class TodoListComponent implements OnInit {
 
   @Input() todoArr: Array<Itodo> = []
-  constructor(private TodoService: TodoService, private matDialog: MatDialog) { }
+  constructor(private TodoService: TodoService, private matDialog: MatDialog, private ShowMessageService: ShowMessageService) { }
 
   ngOnInit(): void {
   }
@@ -37,9 +38,10 @@ export class TodoListComponent implements OnInit {
 
   }
 
-  onIsCompletedStateChange(id : string, eve : Event) {
+  onIsCompletedStateChange(id: string, eve: Event) {
     let checkbox = eve.target as HTMLInputElement;
     this.TodoService.getCheckBoxState(id, checkbox.checked)
+    this.ShowMessageService.showSuccessMessage(`Completion status of Todo ID ${id} has been updated successfully.`);
   }
 
 
