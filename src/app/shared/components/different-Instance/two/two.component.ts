@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
-import { PostService } from '../../service/post.service';
-import { Ipost } from '../../models/post';
+import { PostService } from '../../../service/post.service';
+import { Ipost } from '../../../models/post';
 
 @Component({
   selector: 'app-two',

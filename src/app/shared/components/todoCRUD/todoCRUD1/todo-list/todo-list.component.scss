@@ -1,0 +1,71 @@
+.list-group {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  .list-group-item {
+    padding: 16px 20px;
+    border: 1px solid #e9ecef;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #f8f9fa;
+      transform: translateX(3px);
+    }
+
+    strong {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #343a40;
+
+      input[type="checkbox"] {
+        width: 17px;
+        height: 17px;
+        cursor: pointer;
+        accent-color: #198754;
+      }
+    }
+
+    button {
+      min-width: 75px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: capitalize;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      }
+    }
+  }
+}
+
+// Responsive design
+@media (max-width: 480px) {
+  .list-group {
+    margin: 15px 5px;
+
+    .list-group-item {
+      padding: 12px;
+
+      strong {
+        font-size: 13px;
+      }
+
+      button {
+        min-width: 55px;
+        font-size: 11px;
+        padding: 0 8px;
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { PostService } from '../../service/post.service';
-import { Ipost } from '../../models/post';
+import { PostService } from '../../../service/post.service';
+import { Ipost } from '../../../models/post';
 
 @Component({
   selector: 'app-post-form',
@@ -11,7 +11,6 @@ import { Ipost } from '../../models/post';
 export class PostFormComponent implements OnInit {
 
   constructor() { }
-
   ngOnInit(): void {
   }
 

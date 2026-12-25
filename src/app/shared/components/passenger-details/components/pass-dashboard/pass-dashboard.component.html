@@ -1,0 +1,17 @@
+<app-pass-count [totalCount]="passengerArr.length" [checkInCount]="checkInArr.length">
+
+</app-pass-count>
+
+<ul class="list-group mb-4">
+    <li class="list-group-item" *ngFor="let pass of passengerArr">
+        {{pass.fullname}}
+    </li>
+</ul>
+
+<div class="row">
+    <div class="col-12 mb-3" *ngFor="let pass of passengerArr">
+        <app-pass-card
+        (emitCheckInFlag)="getEmitCheckFlag($event)"
+         [passObj]="pass"></app-pass-card>
+    </div>
+</div>

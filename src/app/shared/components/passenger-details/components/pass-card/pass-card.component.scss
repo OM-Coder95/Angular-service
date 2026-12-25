@@ -1,0 +1,23 @@
+.form-control:disabled {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.fullnameControl {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    background-color: red;
+    border-radius: 50%;
+    top: 12px;
+    left: -8px;
+  }
+}
+
+.fullnameControl.checkIn::before {
+  background-color: yellowgreen;
+}

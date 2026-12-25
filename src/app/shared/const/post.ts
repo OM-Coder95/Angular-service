@@ -16,7 +16,7 @@ export const postArr : Array<Ipost> = [
     {
         "userId": "1",
         "id": "3",
-        "title": "ea molestias quaspe qui ipsa sit aut",
+        "title": "ea molestiasut",
         "body": "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
     },
     {
