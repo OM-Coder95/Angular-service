@@ -33,6 +33,7 @@ export class TodoListComponent implements OnInit {
       .subscribe(res => {
         if (res) {
           this.TodoService.getDeleteId(deleteId);
+          this.ShowMessageService.showSuccessMessage(`Todo with id ${deleteId} is deleted successfully.`)
         }
       })
 
