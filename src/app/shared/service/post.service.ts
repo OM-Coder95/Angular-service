@@ -22,7 +22,7 @@ export class PostService {
     {
       "userId": "1",
       "id": "3",
-      "title": "ea molestias quaspe qui ipsa sit aut",
+      "title": "ea molestias  aut",
       "body": "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
     },
     {
@@ -50,7 +50,7 @@ export class PostService {
     return this.postArr;
   }
 
-  getPost(post : Ipost) {
+  getPost(post: Ipost) {
     this.postArr.push(post);
   }
 

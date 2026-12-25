@@ -37,6 +37,11 @@ export class TodoListComponent implements OnInit {
 
   }
 
+  onIsCompletedStateChange(id : string, eve : Event) {
+    let checkbox = eve.target as HTMLInputElement;
+    this.TodoService.getCheckBoxState(id, checkbox.checked)
+  }
+
 
 
 

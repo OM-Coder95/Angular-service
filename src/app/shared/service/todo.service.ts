@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { Itodo } from '../models/todo';
 import { Subject } from 'rxjs';
+import { stat } from 'fs';
 
 @Injectable({
   providedIn: 'root'
@@ -67,6 +68,14 @@ export class TodoService {
     let getIndex = this.todoArr.findIndex(t => t.todoId === updatedTodo.todoId);
     if (getIndex !== -1) {
       this.todoArr[getIndex] = updatedTodo;
+    }
+  }
+
+  getCheckBoxState(id: string, state: boolean) {
+    let getIndex = this.todoArr.findIndex(t => t.todoId === id);
+    if (getIndex !== -1) {
+      let todo = this.todoArr[getIndex]
+      todo.isCompleted = state;
     }
   }
 
